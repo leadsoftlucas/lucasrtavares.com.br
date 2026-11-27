@@ -27,8 +27,8 @@ export interface PressContent {
 }
 
 const photos = (lang: Lang) => [
-  { label: lang === 'pt' ? 'Foto (alta resolução)' : 'Photo (high resolution)', url: '/assets/lucas-tavares.png' },
-  { label: lang === 'pt' ? 'Foto (620 px)' : 'Photo (620 px)', url: '/assets/lucas-tavares-620.png' },
+  { label: lang === 'pt' ? 'Foto (alta resolução)' : 'Photo (high resolution)', url: '/assets/lucas-terno.png' },
+  { label: lang === 'pt' ? 'Foto (620 px)' : 'Photo (620 px)', url: '/assets/lucas-terno-620.png' },
   { label: 'Avatar', url: '/assets/avatar-front.png' },
   { label: lang === 'pt' ? 'Capa social (1200×630)' : 'Social cover (1200×630)', url: '/assets/og-cover-v2.jpg' },
   { label: lang === 'pt' ? 'Logo pessoal (lambda)' : 'Personal logo (lambda)', url: '/assets/lambda.svg' },
