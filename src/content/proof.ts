@@ -52,13 +52,13 @@ export const proof: Record<Lang, ProofContent> = {
     meta: {
       title: 'Provas: casos, código e palestras · Lucas Resende Tavares',
       description:
-        'Casos com números, 17 pacotes .NET open source, demonstrações de RavenDB com IA, vídeos, artigos e palestras de Lucas Resende Tavares.',
+        'Casos com números, 18 pacotes .NET open source, demonstrações de RavenDB com IA, vídeos, artigos e palestras de Lucas Resende Tavares.',
     },
     h1: 'Provas: casos, código e palestras',
     lead: '*Não peça para acreditar: confira.* Cada item tem data, resultado e link.',
     statsTitle: 'Resumo em números',
     stats: [
-      { value: '17', label: 'pacotes .NET open source' },
+      { value: '18', label: 'pacotes .NET open source' },
       { value: '208 mil+', label: 'downloads no NuGet' },
       { value: '6', label: 'artigos sobre dados, arquitetura e IA' },
       { value: '7', label: 'palcos e comunidades no Brasil e nos EUA (2024–2026)' },
@@ -105,7 +105,7 @@ export const proof: Record<Lang, ProofContent> = {
     codeTitle: 'Código aberto e demonstrações',
     code: [
       {
-        name: '17 pacotes NuGet',
+        name: '18 pacotes NuGet',
         url: links.nugetProfile,
         text: 'Bibliotecas comuns, acesso a dados, adaptadores (BrasilAPI, ViaCEP, IBGE, e-mail, AWS, Azure Entra ID, Google, RavenDB Identity).',
       },
@@ -180,13 +180,13 @@ export const proof: Record<Lang, ProofContent> = {
     meta: {
       title: 'Proof: cases, code and talks · Lucas Resende Tavares',
       description:
-        'Cases with numbers, 17 open-source .NET packages, RavenDB demos with AI, videos, articles and talks by Lucas Resende Tavares.',
+        'Cases with numbers, 18 open-source .NET packages, RavenDB demos with AI, videos, articles and talks by Lucas Resende Tavares.',
     },
     h1: 'Proof: cases, code and talks',
     lead: "*Don't take my word for it: check it.* Every item has a date, a result and a link.",
     statsTitle: 'Summary in numbers',
     stats: [
-      { value: '17', label: 'open-source .NET packages' },
+      { value: '18', label: 'open-source .NET packages' },
       { value: '208k+', label: 'NuGet downloads' },
       { value: '6', label: 'articles on data, architecture and AI' },
       { value: '7', label: 'stages and communities in Brazil and the US (2024–2026)' },
@@ -233,7 +233,7 @@ export const proof: Record<Lang, ProofContent> = {
     codeTitle: 'Open source and demos',
     code: [
       {
-        name: '17 NuGet packages',
+        name: '18 NuGet packages',
         url: links.nugetProfile,
         text: 'Common libraries, data access, adapters (BrasilAPI, ViaCEP, IBGE, e-mail, AWS, Azure Entra ID, Google, RavenDB Identity).',
       },

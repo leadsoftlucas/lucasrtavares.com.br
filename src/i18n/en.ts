@@ -6,8 +6,8 @@ export const en: typeof pt = {
     title: 'Lucas Resende Tavares — Sales Engineer · RavenDB Brazil',
     description: 'Sales Engineer and Solutions Architect at RavenDB. Your bridge to RavenDB in Brazil: evaluation, proof of concept, migration and AI over your data.',
     keywords: 'RavenDB Brazil, RavenDB in Portuguese, Sales Engineer RavenDB, Solutions Architect, RavenDB migration, RavenDB proof of concept, NoSQL data modeling, vector search, AI over data, .NET, C#',
-    ogDescription: 'Data, architecture and the real cost of complexity. Sales Engineer at RavenDB, author of 17 open-source .NET packages and speaker in Brazil and the US.',
-    twitterDescription: 'Data, architecture and the real cost of complexity. Sales Engineer at RavenDB and author of 17 open-source .NET packages.',
+    ogDescription: 'Data, architecture and the real cost of complexity. Sales Engineer at RavenDB, author of 18 open-source .NET packages and speaker in Brazil and the US.',
+    twitterDescription: 'Data, architecture and the real cost of complexity. Sales Engineer at RavenDB and author of 18 open-source .NET packages.',
     ogImageAlt: 'Lucas Resende Tavares — Sales Engineer at RavenDB, your bridge to RavenDB in Brazil',
     ogLocale: 'en_US',
   },
@@ -393,6 +393,7 @@ export const en: typeof pt = {
     'Single sign-on with Azure Entra ID configured in a few lines.',
     'Google reCAPTCHA validated on the backend, with configurable policy and threshold.',
     'E-mail delivery and Google Workspace integrations from service accounts.',
+    'Find the country, region, city and organization behind an IP, with a primary and a fallback provider and automatic pause when a rate limit is hit.',
     'Upload, download and presigned URLs on AWS S3 through Dependency Injection.',
   ],
   packageCategories: {

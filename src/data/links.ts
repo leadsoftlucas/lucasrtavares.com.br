@@ -18,4 +18,4 @@ export const links = {
 } as const;
 
 /** Numeros do bloco "Codigo aberto" (valores fixos no site atual). */
-export const ossStats = { downloads: '208.855', packages: '17', license: 'MIT' } as const;
+export const ossStats = { downloads: '208.907', packages: '18', license: 'MIT' } as const;

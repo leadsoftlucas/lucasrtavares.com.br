@@ -99,6 +99,13 @@ export const packages: NugetPackage[] = [
     repo: 'leadsoft-adapter-google',
   },
   {
+    name: 'LeadSoft.Adapter.IpGeolocation',
+    version: '10.0.0',
+    downloads: '52',
+    category: 'cloud',
+    repo: 'leadsoft-adapter-ipgeolocation',
+  },
+  {
     name: 'LeadSoft.Adapter.Aws.S3',
     version: '10.0.0',
     downloads: '154',

@@ -4,8 +4,8 @@ export const pt = {
     title: 'Lucas Resende Tavares — Sales Engineer · RavenDB Brasil',
     description: 'Sales Engineer e Arquiteto de Soluções na RavenDB. Sua ponte com o RavenDB no Brasil: avaliação, prova de conceito, migração e IA sobre os seus dados.',
     keywords: 'RavenDB Brasil, RavenDB em português, Sales Engineer RavenDB, Arquiteto de Soluções, RavenDB migração, RavenDB prova de conceito, modelagem de dados NoSQL, busca vetorial, IA sobre dados, .NET, C#',
-    ogDescription: 'Dados, arquitetura e o custo real da complexidade. Sales Engineer na RavenDB, autor de 17 pacotes .NET open source e palestrante no Brasil e nos EUA.',
-    twitterDescription: 'Dados, arquitetura e o custo real da complexidade. Sales Engineer na RavenDB e autor de 17 pacotes .NET open source.',
+    ogDescription: 'Dados, arquitetura e o custo real da complexidade. Sales Engineer na RavenDB, autor de 18 pacotes .NET open source e palestrante no Brasil e nos EUA.',
+    twitterDescription: 'Dados, arquitetura e o custo real da complexidade. Sales Engineer na RavenDB e autor de 18 pacotes .NET open source.',
     ogImageAlt: 'Lucas Resende Tavares — Sales Engineer na RavenDB, sua ponte com o RavenDB no Brasil',
     ogLocale: 'pt_BR',
   },
@@ -391,6 +391,7 @@ export const pt = {
     'Single sign-on com Azure Entra ID configurado em poucas linhas.',
     'Google reCAPTCHA validado no backend, com política e limiar configuráveis.',
     'Disparo de e-mail e integrações com Google Workspace a partir de contas de serviço.',
+    'Descubra país, região, cidade e organização de um IP com provedor principal e reserva, e pausa automática quando o limite é atingido.',
     'Upload, download e presigned URLs no AWS S3 via Dependency Injection.',
   ],
   packageCategories: {

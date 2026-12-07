@@ -70,12 +70,12 @@ export const press: Record<Lang, PressContent> = {
       {
         id: 'media',
         label: 'Média (≈ 400 caracteres)',
-        text: 'Lucas Resende Tavares é Sales Engineer e Arquiteto de Soluções na RavenDB e a ponte do banco no Brasil. Programa desde 2007 e projeta software com RavenDB desde 2018. Fundou e liderou a LeadSoft (2018–2025), foi parceiro oficial do RavenDB no Brasil e publicou 17 pacotes .NET open source com mais de 208 mil downloads. Palestrou no TDC São Paulo e na Developer Week, em San Francisco.',
+        text: 'Lucas Resende Tavares é Sales Engineer e Arquiteto de Soluções na RavenDB e a ponte do banco no Brasil. Programa desde 2007 e projeta software com RavenDB desde 2018. Fundou e liderou a LeadSoft (2018–2025), foi parceiro oficial do RavenDB no Brasil e publicou 18 pacotes .NET open source com mais de 208 mil downloads. Palestrou no TDC São Paulo e na Developer Week, em San Francisco.',
       },
       {
         id: 'longa',
         label: 'Longa (≈ 900 caracteres)',
-        text: 'Lucas Resende Tavares nasceu em Belo Horizonte, em 1991, e vive em Curitiba desde 2015. Programa desde 2007 e profissionalmente desde 2009; seu primeiro grande projeto foi um ERP completo, em Delphi, para uma indústria. Em 2018, aprendeu RavenDB em poucas semanas para entregar um sistema a um cliente nos EUA e, desde então, projeta software com esse banco sempre que a escolha é dele (outros bancos só por restrição clara de infraestrutura do cliente). Fundou e liderou a LeadSoft (2018–2025), software house de Curitiba e parceira oficial do RavenDB no Brasil. Em 2025 entrou para o time da RavenDB como Sales Engineer e Arquiteto de Soluções. É autor de 17 pacotes .NET open source (mais de 208 mil downloads), palestrou no TDC São Paulo, na FAE, na Developer Week, no Microsoft Ignite e no TechEx, e escreve sobre dados, arquitetura e IA. Fora do código, escala, faz trilhas e escreve ficção científica.',
+        text: 'Lucas Resende Tavares nasceu em Belo Horizonte, em 1991, e vive em Curitiba desde 2015. Programa desde 2007 e profissionalmente desde 2009; seu primeiro grande projeto foi um ERP completo, em Delphi, para uma indústria. Em 2018, aprendeu RavenDB em poucas semanas para entregar um sistema a um cliente nos EUA e, desde então, projeta software com esse banco sempre que a escolha é dele (outros bancos só por restrição clara de infraestrutura do cliente). Fundou e liderou a LeadSoft (2018–2025), software house de Curitiba e parceira oficial do RavenDB no Brasil. Em 2025 entrou para o time da RavenDB como Sales Engineer e Arquiteto de Soluções. É autor de 18 pacotes .NET open source (mais de 208 mil downloads), palestrou no TDC São Paulo, na FAE, na Developer Week, no Microsoft Ignite e no TechEx, e escreve sobre dados, arquitetura e IA. Fora do código, escala, faz trilhas e escreve ficção científica.',
       },
     ],
     copy: 'Copiar',
@@ -168,12 +168,12 @@ export const press: Record<Lang, PressContent> = {
       {
         id: 'medium',
         label: 'Medium (≈ 400 characters)',
-        text: "Lucas Resende Tavares is a Sales Engineer and Solutions Architect at RavenDB and the database's bridge to Brazil. He has been programming since 2007 and designing software with RavenDB since 2018. He founded and led LeadSoft (2018–2025), was an official RavenDB partner in Brazil and published 17 open-source .NET packages with over 208,000 downloads. He has spoken at TDC São Paulo and Developer Week in San Francisco.",
+        text: "Lucas Resende Tavares is a Sales Engineer and Solutions Architect at RavenDB and the database's bridge to Brazil. He has been programming since 2007 and designing software with RavenDB since 2018. He founded and led LeadSoft (2018–2025), was an official RavenDB partner in Brazil and published 18 open-source .NET packages with over 208,000 downloads. He has spoken at TDC São Paulo and Developer Week in San Francisco.",
       },
       {
         id: 'long',
         label: 'Long (≈ 900 characters)',
-        text: 'Lucas Resende Tavares was born in Belo Horizonte, Brazil, in 1991 and has lived in Curitiba since 2015. He has been programming since 2007 and professionally since 2009; his first big project was a complete ERP in Delphi for a manufacturer. In 2018 he learned RavenDB in a few weeks to deliver a system to a US client and has since designed software with it whenever the choice was his (other databases only when a client had a clear infrastructure constraint). He founded and led LeadSoft (2018–2025), a Curitiba software house and official RavenDB partner in Brazil. In 2025 he joined the RavenDB team as Sales Engineer and Solutions Architect. He authored 17 open-source .NET packages (200,000+ downloads), has spoken at TDC São Paulo, FAE, Developer Week, Microsoft Ignite and TechEx, and writes about data, architecture and AI. Off the keyboard, he climbs, hikes and writes science fiction.',
+        text: 'Lucas Resende Tavares was born in Belo Horizonte, Brazil, in 1991 and has lived in Curitiba since 2015. He has been programming since 2007 and professionally since 2009; his first big project was a complete ERP in Delphi for a manufacturer. In 2018 he learned RavenDB in a few weeks to deliver a system to a US client and has since designed software with it whenever the choice was his (other databases only when a client had a clear infrastructure constraint). He founded and led LeadSoft (2018–2025), a Curitiba software house and official RavenDB partner in Brazil. In 2025 he joined the RavenDB team as Sales Engineer and Solutions Architect. He authored 18 open-source .NET packages (200,000+ downloads), has spoken at TDC São Paulo, FAE, Developer Week, Microsoft Ignite and TechEx, and writes about data, architecture and AI. Off the keyboard, he climbs, hikes and writes science fiction.',
       },
     ],
     copy: 'Copy',

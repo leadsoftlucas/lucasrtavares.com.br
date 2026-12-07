@@ -9,7 +9,7 @@ const text = {
   pt: {
     jobTitle: 'Sales Engineer e Arquiteto de Soluções',
     description:
-      'Sales Engineer e Arquiteto de Soluções na RavenDB e a ponte do banco no Brasil. Programa desde 2007 e projeta software com RavenDB desde 2018. Autor de 17 pacotes .NET open source e palestrante no Brasil e nos EUA.',
+      'Sales Engineer e Arquiteto de Soluções na RavenDB e a ponte do banco no Brasil. Programa desde 2007 e projeta software com RavenDB desde 2018. Autor de 18 pacotes .NET open source e palestrante no Brasil e nos EUA.',
     knowsAbout: [
       'RavenDB',
       'Bancos de dados NoSQL orientados a documentos',
@@ -30,7 +30,7 @@ const text = {
   en: {
     jobTitle: 'Sales Engineer and Solutions Architect',
     description:
-      "Sales Engineer and Solutions Architect at RavenDB and the database's bridge to Brazil. Programming since 2007 and designing software with RavenDB since 2018. Author of 17 open-source .NET packages and speaker in Brazil and the US.",
+      "Sales Engineer and Solutions Architect at RavenDB and the database's bridge to Brazil. Programming since 2007 and designing software with RavenDB since 2018. Author of 18 open-source .NET packages and speaker in Brazil and the US.",
     knowsAbout: [
       'RavenDB',
       'Document-oriented NoSQL databases',
@@ -154,7 +154,7 @@ export function pageJsonLd(kind: PageKind, lang: Lang, name: string) {
       mainEntity: {
         '@type': 'ItemList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: lang === 'pt' ? '17 pacotes .NET no NuGet' : '17 .NET packages on NuGet', url: 'https://www.nuget.org/profiles/lucastavares' },
+          { '@type': 'ListItem', position: 1, name: lang === 'pt' ? '18 pacotes .NET no NuGet' : '18 .NET packages on NuGet', url: 'https://www.nuget.org/profiles/lucastavares' },
           { '@type': 'ListItem', position: 2, name: 'ravendb-demo', url: 'https://github.com/leadsoftlucas/ravendb-demo' },
           { '@type': 'ListItem', position: 3, name: 'ravendb-sales-assistant-demo', url: 'https://github.com/leadsoftlucas/ravendb-sales-assistant-demo' },
         ],
